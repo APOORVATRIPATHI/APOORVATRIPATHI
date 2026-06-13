@@ -42,5 +42,5 @@
 
 ## 📫 Contact
 
-- LinkedIn: <your link>
-- Email: <your email>
+- LinkedIn: https://www.linkedin.com/in/apoorva-tripathi-71aaa4137/
+- Email: apoorvatipathi24@gmail.com
